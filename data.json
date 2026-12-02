@@ -1,23 +1,9 @@
 {
- "generated": "2026-11-27T22:58:59.019Z",
- "hash": "a3307de14ba1dd15",
+ "generated": "2026-12-02T10:12:13.430Z",
+ "hash": "b2e64442f841b038",
  "source": "wrike",
  "space": "MQAAAAENKDdT",
  "sends": [
-  {
-   "d": "2026-07-24",
-   "t": "MB Golf Tournament · reg rmd #2",
-   "p": "golf",
-   "s": "C",
-   "id": "4483804089",
-   "url": "https://app-us2.wrike.com/open.htm?id=4483804089",
-   "o": "",
-   "b": false,
-   "k": "reg",
-   "se": "mb-golf",
-   "st": 3,
-   "auto": false
-  },
   {
    "d": "2026-07-28",
    "t": "CCIF Montréal · reg rmd #2",
