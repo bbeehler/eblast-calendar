@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T10:12:13.430Z",
- "hash": "b2e64442f841b038",
+ "generated": "2026-12-03T12:38:31.717Z",
+ "hash": "01084a0f1ba69b72",
  "source": "wrike",
  "space": "MQAAAAENKDdT",
  "sends": [
@@ -733,6 +733,20 @@
    "auto": false
   },
   {
+   "d": "2026-12-02",
+   "t": "CAIC registration reminder - regular pricing",
+   "p": "caic",
+   "s": "A",
+   "id": "4617070671",
+   "url": "https://app-us2.wrike.com/open.htm?id=4617070671",
+   "o": "",
+   "b": true,
+   "k": "reg",
+   "se": "caic-reg",
+   "st": 2,
+   "auto": true
+  },
+  {
    "d": "2026-12-03",
    "t": "CAIC · registration rmd #2",
    "p": "caic",
@@ -803,7 +817,7 @@
    "auto": false
   },
   {
-   "d": "2027-01-21",
+   "d": "2027-01-26",
    "t": "CCIF sponsorship program reminder",
    "p": "ccif",
    "s": "A",
