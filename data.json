@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T12:38:31.717Z",
- "hash": "01084a0f1ba69b72",
+ "generated": "2026-12-04T08:10:38.081Z",
+ "hash": "decdfe2d9b0198f8",
  "source": "wrike",
  "space": "MQAAAAENKDdT",
  "sends": [
@@ -428,7 +428,7 @@
    "d": "2026-09-18",
    "t": "CCIF Montréal · post-event survey (actual attendees)",
    "p": "ccif",
-   "s": "A",
+   "s": "C",
    "id": "4480136391",
    "url": "https://app-us2.wrike.com/open.htm?id=4480136391",
    "o": "Brian Beehler",
@@ -733,20 +733,6 @@
    "auto": false
   },
   {
-   "d": "2026-12-02",
-   "t": "CAIC registration reminder - regular pricing",
-   "p": "caic",
-   "s": "A",
-   "id": "4617070671",
-   "url": "https://app-us2.wrike.com/open.htm?id=4617070671",
-   "o": "",
-   "b": true,
-   "k": "reg",
-   "se": "caic-reg",
-   "st": 2,
-   "auto": true
-  },
-  {
    "d": "2026-12-03",
    "t": "CAIC · registration rmd #2",
    "p": "caic",
@@ -815,6 +801,20 @@
    "se": "caic-vend",
    "st": 2,
    "auto": false
+  },
+  {
+   "d": "2027-01-26",
+   "t": "CAIC registration reminder - regular pricing",
+   "p": "caic",
+   "s": "A",
+   "id": "4617070671",
+   "url": "https://app-us2.wrike.com/open.htm?id=4617070671",
+   "o": "",
+   "b": true,
+   "k": "reg",
+   "se": "caic-reg",
+   "st": 4,
+   "auto": true
   },
   {
    "d": "2027-01-26",
