@@ -1,23 +1,9 @@
 {
- "generated": "2026-12-04T08:10:38.081Z",
- "hash": "decdfe2d9b0198f8",
+ "generated": "2026-12-06T03:26:21.830Z",
+ "hash": "e1e5ba6c0b87d398",
  "source": "wrike",
  "space": "MQAAAAENKDdT",
  "sends": [
-  {
-   "d": "2026-07-28",
-   "t": "CCIF Montréal · reg rmd #2",
-   "p": "ccif",
-   "s": "C",
-   "id": "4482177474",
-   "url": "https://app-us2.wrike.com/open.htm?id=4482177474",
-   "o": "",
-   "b": false,
-   "k": "reg",
-   "se": "ccif-reg",
-   "st": 3,
-   "auto": false
-  },
   {
    "d": "2026-07-29",
    "t": "BC Golf Tournament · rmd #3, reg closes in 1 week",
