@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T15:29:15.054Z",
- "hash": "ce731022f296fc1c",
+ "generated": "2026-12-08T23:33:13.642Z",
+ "hash": "869497965b53c92c",
  "source": "wrike",
  "space": "MQAAAAENKDdT",
  "sends": [
@@ -719,7 +719,7 @@
    "auto": true
   },
   {
-   "d": "2026-12-21",
+   "d": "2027-01-01",
    "t": "BOD / YL / DSA nominations close",
    "p": "mem",
    "s": "A",
