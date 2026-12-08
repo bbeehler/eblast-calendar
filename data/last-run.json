@@ -1,8 +1,8 @@
 {
- "ran": "2026-12-02T15:23:34.060Z",
+ "ran": "2026-12-08T15:29:15.055Z",
  "queries": {
   "blast": 31,
-  "eblast": 332
+  "eblast": 333
  },
  "skipped": {
   "notSend": [
@@ -303,9 +303,9 @@
    "parents": 1
   }
  ],
- "tasksTotal": 332,
- "folders": 356,
- "blastProjects": 263,
- "sends": 62,
+ "tasksTotal": 333,
+ "folders": 357,
+ "blastProjects": 264,
+ "sends": 60,
  "fromProjects": 4
 }

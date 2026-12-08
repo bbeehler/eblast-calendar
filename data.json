@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T02:16:34.122Z",
- "hash": "912727bbbc6897bd",
+ "generated": "2026-12-08T15:29:15.054Z",
+ "hash": "ce731022f296fc1c",
  "source": "wrike",
  "space": "MQAAAAENKDdT",
  "sends": [
@@ -775,7 +775,7 @@
    "auto": true
   },
   {
-   "d": "2027-01-26",
+   "d": "2027-01-28",
    "t": "CCIF sponsorship program reminder",
    "p": "ccif",
    "s": "A",
