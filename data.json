@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T23:33:13.642Z",
- "hash": "869497965b53c92c",
+ "generated": "2026-12-09T23:16:34.299Z",
+ "hash": "fd1a9feb81be37f4",
  "source": "wrike",
  "space": "MQAAAAENKDdT",
  "sends": [
@@ -716,6 +716,20 @@
    "k": "spons",
    "se": "ccif-sup",
    "st": 4,
+   "auto": true
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Auto-Jobs.ca partnership offer #6 [INSERT AUDIENCE]",
+   "p": "mem",
+   "s": "A",
+   "id": "4465343310",
+   "url": "https://app-us2.wrike.com/open.htm?id=4465343310",
+   "o": "Emily Reed",
+   "b": true,
+   "k": "spons",
+   "se": null,
+   "st": null,
    "auto": true
   },
   {
