@@ -1,37 +1,9 @@
 {
- "generated": "2026-12-09T23:16:34.299Z",
- "hash": "fd1a9feb81be37f4",
+ "generated": "2026-12-14T07:12:25.185Z",
+ "hash": "4766fc3ab51c3418",
  "source": "wrike",
  "space": "MQAAAAENKDdT",
  "sends": [
-  {
-   "d": "2026-08-05",
-   "t": "CCIF Montréal · Supporters reg rmd #1",
-   "p": "ccif",
-   "s": "C",
-   "id": "4513167087",
-   "url": "https://app-us2.wrike.com/open.htm?id=4513167087",
-   "o": "",
-   "b": false,
-   "k": "spons",
-   "se": "ccif-sup",
-   "st": 2,
-   "auto": false
-  },
-  {
-   "d": "2026-08-05",
-   "t": "QC Golf Tournament · rmd #3, 1 week until reg ends",
-   "p": "golf",
-   "s": "C",
-   "id": "4483799212",
-   "url": "https://app-us2.wrike.com/open.htm?id=4483799212",
-   "o": "",
-   "b": false,
-   "k": "reg",
-   "se": "qc-golf",
-   "st": 4,
-   "auto": false
-  },
   {
    "d": "2026-08-07",
    "t": "BC Golf Tournament · KBYG (registered)",
