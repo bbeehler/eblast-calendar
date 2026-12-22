@@ -1,23 +1,9 @@
 {
- "generated": "2026-12-20T00:05:25.389Z",
- "hash": "41ad491da7d132d3",
+ "generated": "2026-12-22T01:00:45.826Z",
+ "hash": "5965ac4f28b7f960",
  "source": "wrike",
  "space": "MQAAAAENKDdT",
  "sends": [
-  {
-   "d": "2026-08-13",
-   "t": "MB Golf Tournament · reg rmd #3",
-   "p": "golf",
-   "s": "C",
-   "id": "4483804109",
-   "url": "https://app-us2.wrike.com/open.htm?id=4483804109",
-   "o": "",
-   "b": false,
-   "k": "reg",
-   "se": "mb-golf",
-   "st": 4,
-   "auto": false
-  },
   {
    "d": "2026-08-14",
    "t": "AB Golf Tournament · reg rmd #3",
