@@ -1,23 +1,9 @@
 {
- "generated": "2026-12-23T01:10:59.675Z",
- "hash": "832c061b3694af4d",
+ "generated": "2026-12-27T00:47:50.501Z",
+ "hash": "a52ca441ed02817e",
  "source": "wrike",
  "space": "MQAAAAENKDdT",
  "sends": [
-  {
-   "d": "2026-08-18",
-   "t": "QC Golf Tournament · KBYG (registered)",
-   "p": "golf",
-   "s": "C",
-   "id": "4480136766",
-   "url": "https://app-us2.wrike.com/open.htm?id=4480136766",
-   "o": "",
-   "b": false,
-   "k": "log",
-   "se": null,
-   "st": null,
-   "auto": false
-  },
   {
    "d": "2026-08-19",
    "t": "Canada Night · reg rmd #3",
