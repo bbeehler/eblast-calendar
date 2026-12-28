@@ -1,51 +1,9 @@
 {
- "generated": "2026-12-27T00:47:50.501Z",
- "hash": "a52ca441ed02817e",
+ "generated": "2026-12-28T02:40:43.231Z",
+ "hash": "a694a6b51be0ca5f",
  "source": "wrike",
  "space": "MQAAAAENKDdT",
  "sends": [
-  {
-   "d": "2026-08-19",
-   "t": "Canada Night · reg rmd #3",
-   "p": "cn",
-   "s": "C",
-   "id": "4483798719",
-   "url": "https://app-us2.wrike.com/open.htm?id=4483798719",
-   "o": "",
-   "b": true,
-   "k": "reg",
-   "se": "cn-reg",
-   "st": 4,
-   "auto": false
-  },
-  {
-   "d": "2026-08-19",
-   "t": "CCIF Montréal · reg rmd #3",
-   "p": "ccif",
-   "s": "C",
-   "id": "4482177487",
-   "url": "https://app-us2.wrike.com/open.htm?id=4482177487",
-   "o": "",
-   "b": false,
-   "k": "reg",
-   "se": "ccif-reg",
-   "st": 4,
-   "auto": false
-  },
-  {
-   "d": "2026-08-19",
-   "t": "Tariff eBlast to members",
-   "p": "mem",
-   "s": "C",
-   "id": "4535854776",
-   "url": "https://app-us2.wrike.com/open.htm?id=4535854776",
-   "o": "Sebastien Guindon",
-   "b": true,
-   "k": "adv",
-   "se": null,
-   "st": null,
-   "auto": false
-  },
   {
    "d": "2026-08-20",
    "t": "I-CAR Platinum email",
