@@ -1,23 +1,9 @@
 {
- "generated": "2026-12-28T02:40:43.231Z",
- "hash": "a694a6b51be0ca5f",
+ "generated": "2026-12-29T03:35:16.816Z",
+ "hash": "7cfe22c957ed46c1",
  "source": "wrike",
  "space": "MQAAAAENKDdT",
  "sends": [
-  {
-   "d": "2026-08-20",
-   "t": "I-CAR Platinum email",
-   "p": "icar",
-   "s": "C",
-   "id": "4530024317",
-   "url": "https://app-us2.wrike.com/open.htm?id=4530024317",
-   "o": "",
-   "b": true,
-   "k": "content",
-   "se": null,
-   "st": null,
-   "auto": false
-  },
   {
    "d": "2026-08-21",
    "t": "CCIF Montréal · Supporters reg rmd #2",
