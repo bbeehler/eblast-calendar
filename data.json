@@ -1,23 +1,9 @@
 {
- "generated": "2026-12-29T03:35:16.816Z",
- "hash": "7cfe22c957ed46c1",
+ "generated": "2026-12-30T00:40:17.299Z",
+ "hash": "a7e9e31efc63fc8b",
  "source": "wrike",
  "space": "MQAAAAENKDdT",
  "sends": [
-  {
-   "d": "2026-08-21",
-   "t": "CCIF Montréal · Supporters reg rmd #2",
-   "p": "ccif",
-   "s": "A",
-   "id": "4513167153",
-   "url": "https://app-us2.wrike.com/open.htm?id=4513167153",
-   "o": "",
-   "b": false,
-   "k": "spons",
-   "se": "ccif-sup",
-   "st": 3,
-   "auto": false
-  },
   {
    "d": "2026-08-26",
    "t": "AB Golf Tournament · KBYG (registered)",
@@ -560,8 +546,8 @@
    "o": "",
    "b": false,
    "k": "spons",
-   "se": "ccif-sup",
-   "st": 4,
+   "se": "ccif-spons-2026-12",
+   "st": 1,
    "auto": true
   },
   {
